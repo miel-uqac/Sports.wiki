@@ -1,4 +1,4 @@
-**PlateformeSport**
+## PlateformeSport
  
 - [Accueil](Home)
 - [Présentation](Presentation)
