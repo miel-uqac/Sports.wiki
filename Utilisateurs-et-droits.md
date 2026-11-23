@@ -9,7 +9,7 @@ Chaque compte a **un seul rôle**. Comme une installation correspond à une seul
 | Rôle | Qui c'est | Ce que cette personne peut faire |
 |---|---|---|
 | **Administrateur·rice** | La personne qui gère la plateforme | Créer les comptes et les fiches de joueur·ses, modifier les paramètres, planifier des séances, voir toutes les données |
-| **Staff** | Entraîneur·euse, assistant·e, préparateur·rice physique, analyste | Planifier des séances, remplir un questionnaire pour un·e joueur·se, consulter les résultats de **tous les joueur·ses** |
+| **Personnel** | Entraîneur·euse, assistant·e, préparateur·rice physique, analyste | Planifier des séances, remplir un questionnaire pour un·e joueur·se, consulter les résultats de **tous les joueur·ses** |
 | **Joueur·se** | Une personne de l'équipe | Remplir ses questionnaires, consulter **ses propres résultats** uniquement |
  
 Précisions :
