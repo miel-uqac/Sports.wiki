@@ -43,7 +43,3 @@ Le projet fournit le logiciel et le guide ; **chaque équipe est responsable de 
 - respect des règles de protection des données applicables à son établissement ;
 - information et consentement des joueur·ses.
 Ces responsabilités sont rappelées clairement dans la documentation et dans le fichier de licence du projet.
- 
----
- 
-[← Comptes et droits](05-comptes-et-droits.md) · [Retour à l'accueil](README.md) · [Suivant : Qualité, sécurité et données →](07-qualite-securite-donnees.md)
