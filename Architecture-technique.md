@@ -1,7 +1,5 @@
 # Architecture technique
  
-[← Qualité, sécurité et données](07-qualite-securite-donnees.md) · [Retour à l'accueil](README.md) · [Suivant : Équipe et planning →](09-equipe-et-planning.md)
- 
 > **Pour qui ?** Surtout l'équipe de développement. Chaque notion technique est expliquée en une phrase pour que les autres lecteur·rices puissent suivre.
  
 ## 8.1 Vue d'ensemble
