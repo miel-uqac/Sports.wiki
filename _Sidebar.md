@@ -1,7 +1,7 @@
-## PlateformeSport
+# PlateformeSports
  
-- [Accueil](Home)
-- [Présentation](Presentation)
+### [Accueil](Home)
+### [Présentation](Presentation)
 - [Utilisateurs et droits](Utilisateurs-et-droits)
 - [Questionnaires et saisie](Questionnaires-et-saisie)
 - [Tableaux de bord](Tableaux-de-bord)
