@@ -1,4 +1,4 @@
-# Personnes utilisatrices et droits
+# 2. Personnes utilisatrices et droits
  
 Cette page explique **qui utilise la plateforme**, comment on se connecte et **qui a le droit de faire quoi**.
  
