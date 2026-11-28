@@ -2,7 +2,7 @@
  
 - [Accueil](Home)
 - [Présentation](Presentation)
-- [Utilisateurs et droits](Utilisateurs-et-droits)
+- [Personnes utilisatrices et droits](Personnes-et-droits)
 - [Questionnaires et saisie](Questionnaires-et-saisie)
 - [Tableaux de bord](Tableaux-de-bord)
 - [Installation et maintenance](Installation-et-maintenance)
