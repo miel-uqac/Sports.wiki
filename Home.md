@@ -1,13 +1,13 @@
-# PlateformeSport : suivi d'une équipe sportive
+# PlateformeSports : suivre une équipe sportive
  
-> *PlateformeSport* est un nom de travail, à remplacer.
+> *PlateformeSports* est un nom de travail temporaire, à remplacer.
  
-Une plateforme Web **simple, gratuite et ouverte** pour les équipes sportives. Les personnes joueuses ou le personnel remplissent des questionnaires standardisés ; le personnel voit les résultats sous forme de graphiques et de tableaux.
+Une plateforme Web **simple, gratuite et ouverte** pour les équipes sportives. Les athlètes ou le personnel remplissent des questionnaires standardisés ; le personnel voit les résultats sous forme de graphiques et de tableaux.
  
 | Élément | Valeur |
 |---|---|
-| **Version du cahier des charges** | 0.4 (brouillon) |
-| **Date** | 23 novembre 2026 |
+| **Version du cahier des charges** | 0.5 (brouillon) |
+| **Date** | 27 novembre 2026 |
 | **Type de projet** | Projet académique, libre et gratuit |
 | **Principe de base** | Une installation = **une équipe** et **un sport** |
 | **Sports au départ** | Hockey (principal) ou volleyball, choisi à l'installation |
@@ -16,10 +16,11 @@ Une plateforme Web **simple, gratuite et ouverte** pour les équipes sportives. 
   
 ## L'idée en 30 secondes
  
-1. La plateforme fournit **quelques questionnaires standardisés et validés**. Personne ne peut les modifier.
-2. Le personnel ouvre une **séance** (une date et un questionnaire). Les personnes joueuses répondent, ou le personnel répond à leur place.
-3. Le personnel consulte le **tableau de bord de l'équipe** et la **fiche de chaque personne joueuse**.
-4. Chaque personne joueuse voit **ses propres résultats**, et seulement les siens.
+1. La plateforme fournit **quelques questionnaires standardisés et validés**. Personne ne peut modifier les questions et leur ordre.
+2. Le personnel ouvre une **séance** (une date et un questionnaire). Les athlètes répondent, 
+ou le personnel répond à leur place.
+3. Le personnel consulte le **tableau de bord de l'équipe** et la **fiche de chaque athlète**.
+4. Chaque athlète voit **ses propres résultats**, et seulement les siens.
 Chaque équipe installe **sa propre copie** sur un petit serveur, en suivant un guide pas à pas. Il n'y a pas de service central.
  
 ## Les pages de ce Wiki
@@ -27,7 +28,7 @@ Chaque équipe installe **sa propre copie** sur un petit serveur, en suivant un 
 | Page | Contenu |
 |---|---|
 | [Présentation](Presentation) | Pourquoi ce projet, ce que fait la v1, idées pour plus tard |
-| [Utilisateurs et droits](Utilisateurs-et-droits) | Les trois rôles, les comptes et qui peut faire quoi |
+| [Personnes utilisatrices et droits](Personnes-et-droits) | Les trois rôles de base, les comptes et qui peut faire quoi |
 | [Questionnaires et saisie](Questionnaires-et-saisie) | Les questionnaires fournis, les séances et l'enregistrement des réponses |
 | [Tableaux de bord](Tableaux-de-bord) | Ce que l'on voit à l'écran et les calculs |
 | [Installation et maintenance](Installation-et-maintenance) | Ce qu'une équipe doit pouvoir faire pour installer et entretenir sa copie |
@@ -37,7 +38,7 @@ Chaque équipe installe **sa propre copie** sur un petit serveur, en suivant un 
 | [Risques et questions ouvertes](Risques-et-questions-ouvertes) | Ce qui peut mal tourner et ce qu'il reste à décider |
 | [Glossaire](Glossaire) | Définition des termes techniques |
  
-> Si vous découvrez le projet, lisez [Présentation](Presentation), [Utilisateurs et droits](Utilisateurs-et-droits), [Questionnaires et saisie](Questionnaires-et-saisie) et [Tableaux de bord](Tableaux-de-bord).
+> Si vous découvrez le projet, lisez [Présentation](Presentation), [Personnes utilisatrices et droits](Personnes-et-droits), [Questionnaires et saisie](Questionnaires-et-saisie) et [Tableaux de bord](Tableaux-de-bord).
  
 ---
  
@@ -47,8 +48,8 @@ Chaque exigence porte une référence composée d'un **préfixe** (lettres) et d
  
 | Préfixe | Signification | Page |
 |---|---|---|
-| **SC** | Scénarios d'utilisation | [Utilisateurs et droits](Utilisateurs-et-droits) |
-| **ACC** | Accès : comptes et droits | [Utilisateurs et droits](Utilisateurs-et-droits) |
+| **SC** | Scénarios d'utilisation | [Personnes utilisatrices et droits](Personnes-et-droits) |
+| **ACC** | Accès : comptes et droits | [Personnes utilisatrices et droits](Personnes-et-droits) |
 | **QUE** | Questionnaires | [Questionnaires et saisie](Questionnaires-et-saisie) |
 | **SAI** | Séances et saisie des réponses | [Questionnaires et saisie](Questionnaires-et-saisie) |
 | **TAB** | Tableaux de bord | [Tableaux de bord](Tableaux-de-bord) |
