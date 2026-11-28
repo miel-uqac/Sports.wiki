@@ -54,7 +54,7 @@ Ces idées servent à alléger la première version sans se fermer de portes.
 - Créer ou modifier ses propres questionnaires.
 - Importer des fichiers (tableurs).
 - Se connecter à d'autres services de collecte.
-  - Questionnaires (REDCap, LimeSurvey).
+  - Questionnaires ([REDCap](https://project-redcap.org), [LimeSurvey](https://www.limesurvey.org/fr)).
   - Matériel de test (chronométrage, capteurs).
 
 **Organisation**
