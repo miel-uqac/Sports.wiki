@@ -88,7 +88,7 @@ Tout le site passe par **une couche d'accès** : un seul dossier du code qui sai
 | Calculs | Fonctions TypeScript simples, sans dépendance | Faciles à tester et à comprendre |
 | Tests et qualité | [Vitest](https://vitest.dev) ou [Jest](https://jestjs.io/fr/), [ESLint](https://eslint.org), [Prettier](https://prettier.io), [GitHub Actions](https://github.com/features/actions?locale=fr-fr) | Tests automatiques à chaque modification |
 | Installation | [Docker Compose](https://docs.docker.com/compose/), avec une alternative sans Docker | Installation reproductible |
-| Connexion sécurisée | Un serveur web intermédiaire simple (comme Caddy) | HTTPS automatique |
+| Connexion sécurisée | Un serveur web intermédiaire simple (comme [Caddy](https://caddyserver.com)) | HTTPS automatique |
  
 ## 7.7 Organisation du dépôt de code
  
