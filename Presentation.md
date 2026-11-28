@@ -20,7 +20,7 @@ Ces principes servent d'arbitre chaque fois qu'un choix est discuté.
 | Principe | Ce que cela veut dire |
 |---|---|
 | **Simple** | Peu de fonctions, mais bien faites. Quand deux idées s'opposent, on choisit la plus simple. |
-| **Un pas à la fois** | D'abord une plateforme qui fonctionne pour **une seule équipe et un seul sport**. Le reste viendra ensuite. |
+| **Un pas à la fois** | D'abord une plateforme qui fonctionne pour **une seule équipe et un seul sport à la fois**. Le reste viendra ensuite. |
 | **Fiable** | Les questionnaires sont standardisés et validés ; personne ne peut les modifier, ce qui garantit des résultats comparables. |
 | **Léger à héberger** | Un seul petit serveur suffit. Pas de service compliqué à surveiller. |
 | **Autonome** | Chaque équipe installe et gère sa propre copie, sans dépendre d'un service central. |
