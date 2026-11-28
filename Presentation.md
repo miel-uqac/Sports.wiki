@@ -72,7 +72,7 @@ Ces idées servent à alléger la première version sans se fermer de portes.
 - Rapports PDF.
 - Téléchargement des résultats (CSV).
 - Utilisation hors connexion.
-- Application mobile.
+- Application mobile (native).
 - Analyse avancée (éventuellement avec de l'intelligence artificielle exécutée localement).
 
 **Interface et comptes**
