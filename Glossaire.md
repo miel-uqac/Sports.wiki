@@ -24,7 +24,7 @@ Les termes sont classés par ordre alphabétique.
 | **Prototype** | Une première version fonctionnelle, destinée à tester l'idée avant de la perfectionner. |
 | **Questionnaire validé** | Questionnaire dont la qualité (fiabilité, pertinence) a été vérifiée par des études scientifiques. Sa formulation ne doit pas être modifiée. |
 | **Règle d'accès** | Règle appliquée par le serveur qui décide qui peut lire, créer, modifier ou supprimer une information. |
-| **Rôle** | Le type de compte d'une personne (administrateur·rice, staff, joueur·se), qui détermine ses droits. |
+| **Rôle** | Le type de compte d'une personne utilisatrice (personne administratrice, personnel, athlète), qui détermine ses droits. |
 | **Sauvegarde** | Copie des données conservée ailleurs pour pouvoir les récupérer en cas de problème. |
 | **Score** | Résultat calculé à partir des réponses à un questionnaire, selon sa méthode officielle. |
 | **Séance** | Un moment précis où un questionnaire est proposé : une date et un questionnaire. |
