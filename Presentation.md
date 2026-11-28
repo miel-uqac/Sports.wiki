@@ -2,7 +2,7 @@
  
 ## 1.1 Pourquoi ce projet ?
  
-Dans les équipes sportives universitaires, les personnes joueuses remplissent régulièrement des **questionnaires** (bien-être, fatigue, effort perçu…). Les réponses se retrouvent souvent dans des tableurs, sur papier ou dans plusieurs outils différents. Résultat : le personnel d'entraînement a du mal à **retrouver, comparer et suivre l'évolution** de leurs personnes joueuses.
+Dans les équipes sportives universitaires, les athlètes remplissent régulièrement des **questionnaires** (bien-être, fatigue, effort perçu...). Les réponses se retrouvent souvent dans des tableurs, sur papier ou dans plusieurs outils différents. Résultat : le personnel d'entraînement a du mal à **retrouver, comparer et suivre l'évolution** de leurs athlètes.
  
 ## 1.2 Ce que le projet apporte
  
@@ -31,29 +31,31 @@ Ces principes servent d'arbitre chaque fois qu'un choix est discuté.
  
 - **2 ou 3 questionnaires** standardisés et validés, fournis avec la plateforme et non modifiables.
 - **Séances** : on choisit une date et un questionnaire, à tout moment.
-- **Enregistrement des réponses**, par les personnes joueuses ou par le personnel.
-- **Tableau de bord d'équipe** et **fiche de chaque personne joueuse**, avec des calculs simples (moyenne, évolution...).
-- **Comptes et droits d'accès** (personne administratrice, personnel et joueuse).
+- **Enregistrement des réponses**, par les athlètes ou par le personnel.
+- **Tableau de bord d'équipe** et **fiche de chaque athlète**, avec des calculs simples (moyenne, évolution...).
+- **Comptes et droits d'accès** (personne administratrice, personnel et athlète).
 - **Interface en français**.
 - **Guide d'installation** pour qu'une équipe installe sa propre copie.
+
 > **Choix de simplification :** une installation correspond à **une équipe et un sport**. Le sport (hockey ou volleyball) est choisi à l'installation.
  
 ## 1.5 Pour qui ?
  
 - **Au départ :** une équipe universitaire de hockey ou de volleyball.
 - **Ensuite :** toute équipe (amateur, jeunes, autres sports) qui veut installer sa propre copie.
-- **Taille :** une installation est pensée pour **quelques dizaines de personnes** (le personnel et les personnes joueuses d'une équipe).
+- **Taille :** une installation est pensée pour **quelques dizaines de personnes** (le personnel et les athlètes d'une équipe).
 
 ## 1.6 Idées pour plus tard
  
-Ces idées servent à ne pas se fermer de portes, sans alourdir la v1.
+Ces idées servent à alléger la première version sans se fermer de portes.
  
 **Questionnaires et données**
  
-- Créer ou modifier ses propres questionnaires, ou ajouter de nouveaux questionnaires validés.
-- Ajouter des tests physiques (sauts, sprints, endurance).
-- Importer des fichiers (tableurs) et connecter du matériel de test (chronométrage, capteurs).
-- Se connecter à d'autres outils de collecte (REDCap, LimeSurvey).
+- Créer ou modifier ses propres questionnaires.
+- Importer des fichiers (tableurs).
+- Se connecter à d'autres services de collecte.
+  - Questionnaires (REDCap, LimeSurvey).
+  - Matériel de test (chronométrage, capteurs).
 
 **Organisation**
  
@@ -64,11 +66,14 @@ Ces idées servent à ne pas se fermer de portes, sans alourdir la v1.
 **Fonctions**
  
 - Saisie des réponses de toute l'équipe dans un seul tableau.
-- Comparaison avec la moyenne de l'équipe dans la vue de la personne joueuse.
+- Comparaison avec la moyenne de l'équipe dans l'interface des athlètes.
 - Graphique en toile d'araignée, comparaison de deux personnes ou de deux périodes.
-- Alertes et notifications, rapports PDF, téléchargement des résultats (CSV).
-- Utilisation hors connexion et application mobile.
-- Analyse avancée, éventuellement avec de l'intelligence artificielle exécutée localement.
+- Alertes et notifications.
+- Rapports PDF.
+- Téléchargement des résultats (CSV).
+- Utilisation hors connexion.
+- Application mobile.
+- Analyse avancée (éventuellement avec de l'intelligence artificielle exécutée localement).
 
 **Interface et comptes**
  
@@ -77,5 +82,5 @@ Ces idées servent à ne pas se fermer de portes, sans alourdir la v1.
 
 **Technique**
  
-- Remplacer PocketBase par un autre outil, comme Supabase.
+- Remplacer [PocketBase](https://pocketbase.io) par un autre outil, comme [TrailBase](https://trailbase.io) ou [Supabase](https://supabase.com).
  
