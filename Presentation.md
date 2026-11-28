@@ -1,4 +1,4 @@
-# Présentation du projet
+# 1. Présentation du projet
  
 ## 1.1 Pourquoi ce projet ?
  
